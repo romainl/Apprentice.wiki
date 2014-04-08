@@ -17,13 +17,13 @@
 
 #### Terminal.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` tp `xterm-256color`:
+Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` to `xterm-256color`:
 
 ![Terminal](http://i.imgur.com/vgsDbdV.png)
 
 #### iTerm.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` tp `xterm-256color`:
+Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` to `xterm-256color`:
 
 ![iTerm](http://i.imgur.com/KhX38BE.png)
 
