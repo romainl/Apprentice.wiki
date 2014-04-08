@@ -31,20 +31,29 @@ Open the *Preferences* window and use the widget highlighted in the screenshot b
 
 ### X11
 
-Add the settings below to `~/.Xresources`.
-
-Once the file is written to disk, issue this command to load your new settings:
-
-    $ xrdb ~/.Xresources
-
 #### xterm
+
+Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
 
     xterm*termName:     xterm-256color
 
 #### URxvt
 
+Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
+
     URxvt*.termName:    rxvt-unicode-256color
 
+#### evilvte
+
+I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
+
+#### LXTerminal
+
+I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
+
+#### Termit
+
+I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
 ---
 
 ### Gnome
