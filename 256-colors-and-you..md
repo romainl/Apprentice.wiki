@@ -1,3 +1,4 @@
+* [Introduction](#introduction)
 * [Mac OS X](#mac-os-x)
 * [X11](#x11)
 * [Gnome](#gnome)
@@ -6,17 +7,23 @@
 
 ---
 
+### Introduction
+
+(later)
+
+---
+
 ### Mac OS X
 
 #### Terminal.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below:
+Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` tp `xterm-256color`:
 
 ![Terminal](http://i.imgur.com/vgsDbdV.png)
 
 #### iTerm.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below:
+Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` tp `xterm-256color`:
 
 ![iTerm](http://i.imgur.com/KhX38BE.png)
 
