@@ -17,13 +17,13 @@
 
 #### Terminal.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on the *Settings* toolbar button and use the widget highlighted below in the  the *Advanced* tab to set your `TERM` to `xterm-256color`:
 
 ![Terminal](http://i.imgur.com/vgsDbdV.png)
 
 #### iTerm.app
 
-Open the *Preferences* window and use the widget highlighted in the screenshot below to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on *Profiles* in the toolbar and use the widget highlighted below in the  the *Terminal* tab to set your `TERM` to `xterm-256color`:
 
 ![iTerm](http://i.imgur.com/KhX38BE.png)
 
@@ -43,24 +43,31 @@ Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
 
     URxvt*.termName:    rxvt-unicode-256color
 
+#### ROXTerm
+
+In the *Preferences* menu, choose *Edit Current Profile*, then *General* and add the line below to the `TERM environment variable` text field:
+
+    xterm-256color
+
 #### evilvte
 
-I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
+I couldn't find a reliable way to set the default `TERM` beside hardcoding it in `~/.bashrc` (or similar file).
 
 #### LXTerminal
 
-I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
+I couldn't find a reliable way to set the default `TERM` beside hardcoding it in `~/.bashrc` (or similar file).
 
 #### Termit
 
-I couldn't find a reliable way to set the default `TERM`, either at compile-time or at run-time.
+I couldn't find a reliable way to set the default `TERM` beside hardcoding it in `~/.bashrc` (or similar file).
+
 ---
 
 ### Gnome
 
-This works for Gnome terminal, Terminator and probably other VTE-based terminal emulators.
+This method works for Gnome terminal and Terminator.
 
-Add the following lines to `~/.bashrc`:
+Add the following lines to `~/.bashrc` (or similar file):
 
         if [ $TERM == "xterm" ] ; then
             if [ $COLORTERM -a $COLORTERM = "gnome-terminal" ] ; then
@@ -72,9 +79,9 @@ Add the following lines to `~/.bashrc`:
 
 ### KDE
 
-#### Konsole
+#### Konsole and Yakuake
 
-Open the *Settings* window, press the highlighted *Edit…* button and add these lines:
+In the *Settings* menu, choose the profile to edit, then press the highlighted *Edit…* button and add these lines:
 
     TERM=xterm-256color
     COLORTERM=1
