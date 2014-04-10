@@ -92,4 +92,6 @@ In the *Settings* menu, choose the profile to edit, then press the highlighted *
 
 ### Windows
 
-(later)
+#### Putty
+
+WIP: in Putty settings:  Connection -> Data -> terminal-type string
