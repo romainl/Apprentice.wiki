@@ -5,11 +5,26 @@
 * [KDE](#kde)
 * [Windows](#windows)
 
----
-
 ### Introduction
 
-(later)
+When run in a terminal emulator, either via a multiplexer or not, Vim is always limited by the capacities of the emulator itself. Most emulators in use today are just as able of displaying millions of colors as GVim/MacVim but various good and bad reasons usually limit them to the 256 more or less standardized colors in [the xterm palette](https://upload.wikimedia.org/wikipedia/en/1/15/Xterm_256color_chart.svg). Moreover, those emulators generally don't like to brag about their colors so they tend to present themselves to the programs they host as "color-challenged".
+
+Colorscheme authors have always felt frustrated by such harsh limitations and found GUI Vim and its millions of colors a lot more attractive. Of course, the point of the exercise is not to display every color on the screen at the same time but to be able to pick colors in a much wider palette and thus attain a relative creative freedom.
+
+Terminal emulators capable of displaying 256 colors offer a helpful compromise but, judging by all the issues I've seen since I started with Vim, "256 colors" is not that easy to get. Or is it?
+
+Well… it is actually very easy to get 256 colors in your terminal (and thus in Vim). The process is straightforward and only requires you edit one or two files. Nothing more.
+
+1. Configure your terminal emulator (or if there's no way to do that, your shell) so that it prints back the same string to every program asking about its `$TERM`. The most classic value is:
+
+    xterm-256color
+
+but it could be:
+
+    screen-256color
+
+2. (optional) Configure your terminal multiplexer to use a proper `TERM`.
+
 
 ---
 
