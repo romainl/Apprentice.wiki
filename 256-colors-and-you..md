@@ -65,7 +65,7 @@ Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
 
     URxvt*.termName:    rxvt-unicode-256color
 
-Note that you will need the `rxvt-unicode-256color`.
+Note that you will need the `rxvt-unicode-256color` package (that's its name on Debian, YMMV).
 
 #### ROXTerm
 
@@ -117,3 +117,7 @@ In the *Settings* menu, choose the profile to edit, then press the highlighted *
 #### Putty
 
 WIP: in Putty settings:  Connection -> Data -> terminal-type string
+
+#### mintty
+
+(todo)
