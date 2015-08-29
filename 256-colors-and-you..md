@@ -20,6 +20,8 @@ It is pretty easy to get 256 colors in your terminal (and thus in Vim). And also
         xterm-256color
         screen-256color
 
+   and so on…
+
    The "optimal" value depends on your terminal emulator, though.
 
 2. Optionally, configure your terminal multiplexer to use a proper `$TERM`.
