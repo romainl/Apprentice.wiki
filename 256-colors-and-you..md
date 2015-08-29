@@ -15,9 +15,12 @@ It is pretty easy to get 256 colors in your terminal (and thus in Vim). The proc
 
 1. Configure your terminal emulator (or your shell if your terminal emulator doesn't let you) so that the `$TERM` variable unequivocally tells Vim that it can use 256 colors.
 
-   The most classic value is:
+   Valid values always contain the string `256color`:
 
         xterm-256color
+        screen-256color
+
+   The exact value depends on your terminal emulator.
 
 2. Optionally, configure your terminal multiplexer to use a proper `$TERM`.
 
@@ -33,19 +36,19 @@ That's it.
 
 No need to add anything to your `vimrc` or to start your terminal multiplexer with magical flags.
 
-But software being software and platforms being platforms, the first step is done differently in *almost* every terminal emulator. Let's see how we can do it, emulatro by emulator.
+But software being software and platforms being platforms, the first step is done differently in *almost* every terminal emulator. Let's see how we can do it, emulator by emulator.
 
 ### Mac OS X
 
 #### Terminal.app
 
-Open the *Preferences* window, click on the *Settings* toolbar button and use the widget highlighted below in the  the *Advanced* tab to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on the *Settings* button and use the widget highlighted below, in the *Advanced* tab, to set your `TERM` to `xterm-256color`:
 
 ![Terminal](http://i.imgur.com/vgsDbdV.png)
 
 #### iTerm.app
 
-Open the *Preferences* window, click on *Profiles* in the toolbar and use the widget highlighted below in the  the *Terminal* tab to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on the *Profiles* button and use the widget highlighted below, in the *Terminal* tab, to set your `TERM` to `xterm-256color`:
 
 ![iTerm](http://i.imgur.com/KhX38BE.png)
 
@@ -57,13 +60,13 @@ Open the *Preferences* window, click on *Profiles* in the toolbar and use the wi
 
 Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
 
-    xterm*termName:     xterm-256color
+    xterm*termName: xterm-256color
 
 #### URxvt
 
 Add this line to `~/.Xresources` and do `$ xrdb ~/.Xresources`.
 
-    URxvt*.termName:    rxvt-unicode-256color
+    URxvt*.termName: rxvt-unicode-256color
 
 Note that you will need the `rxvt-unicode-256color` package (that's its name on Debian, YMMV).
 
@@ -105,7 +108,7 @@ Add the following lines to `~/.bashrc` (or similar file):
 
 #### Konsole and Yakuake
 
-In the *Settings* menu, choose the profile to edit, then press the highlighted *Edit…* button and add these lines:
+In the *Settings* menu, choose the profile to edit, then press the *Edit…* button and add these lines:
 
     TERM=xterm-256color
     COLORTERM=1
@@ -113,6 +116,10 @@ In the *Settings* menu, choose the profile to edit, then press the highlighted *
 ![Konsole](http://i.imgur.com/ex3OqyW.png)
 
 ### Windows
+
+#### The Windows console
+
+The Windows console doesn't support 256 colors.
 
 #### Putty
 
