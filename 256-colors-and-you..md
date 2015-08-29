@@ -110,7 +110,7 @@ Add the following lines to `~/.bashrc` (or similar file):
 
 #### Konsole and Yakuake
 
-In the *Settings* menu, choose the profile to edit then press the *Edit…* button and add these lines:
+In the *Settings* menu, choose the profile to edit, press the *Edit…* button and add these lines in the text field:
 
     TERM=xterm-256color
     COLORTERM=1
