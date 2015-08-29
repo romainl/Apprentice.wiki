@@ -42,13 +42,13 @@ But software being software and platforms being platforms, the first step is don
 
 #### Terminal.app
 
-Open the *Preferences* window, click on the *Settings* button and use the widget highlighted below, in the *Advanced* tab, to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on the *Settings* button, choose the *Advanced* tab and use the widget highlighted below to set your `TERM` to `xterm-256color`:
 
 ![Terminal](http://i.imgur.com/vgsDbdV.png)
 
 #### iTerm.app
 
-Open the *Preferences* window, click on the *Profiles* button and use the widget highlighted below, in the *Terminal* tab, to set your `TERM` to `xterm-256color`:
+Open the *Preferences* window, click on the *Profiles* button, choose the *Terminal* tab and use the widget highlighted below to set your `TERM` to `xterm-256color`:
 
 ![iTerm](http://i.imgur.com/KhX38BE.png)
 
@@ -108,7 +108,7 @@ Add the following lines to `~/.bashrc` (or similar file):
 
 #### Konsole and Yakuake
 
-In the *Settings* menu, choose the profile to edit, then press the *Edit…* button and add these lines:
+In the *Settings* menu, choose the profile to edit then press the *Edit…* button and add these lines:
 
     TERM=xterm-256color
     COLORTERM=1
