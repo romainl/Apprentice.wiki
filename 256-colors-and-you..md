@@ -7,20 +7,20 @@
 
 ### Introduction
 
-When run in a terminal emulator, either via a multiplexer or not, Vim is always limited by the capabilities of the emulator itself. Most emulators in use today are just as able of displaying millions of colors as GVim/MacVim but various good and bad reasons usually limit them to the 256 more or less standardized colors in [the xterm palette](https://upload.wikimedia.org/wikipedia/en/1/15/Xterm_256color_chart.svg). Moreover, those emulators generally don't like to brag about their colors so they tend to present themselves to the programs they host as "color-challenged".
+When run in a terminal emulator, either via a multiplexer or not, Vim is always limited by the capabilities of the emulator itself. Most emulators in use today are just as able of displaying millions of colors as GVim/MacVim but various good and bad reasons usually limit them to the 256 more or less standardized colors in [the xterm palette](https://upload.wikimedia.org/wikipedia/en/1/15/Xterm_256color_chart.svg). Moreover, those emulators generally don't like to brag about their colors capabilities so they tend to present themselves to the programs they host as "color-challenged" by default.
 
 But one thing is certain: given the right information, Vim *always* does the right thing.
 
-It is pretty easy to get 256 colors in your terminal (and thus in Vim). The process is straightforward…
+It is pretty easy to get 256 colors in your terminal (and thus in Vim). And also relatively straightforward…
 
-1. Configure your terminal emulator (or your shell if your terminal emulator doesn't let you) so that the `$TERM` variable unequivocally tells Vim that it can use 256 colors.
+1. Configure your terminal emulator (or your shell if your terminal emulator doesn't give you that ability) so that the `$TERM` variable unequivocally tells Vim that it can use 256 colors.
 
    Valid values always contain the string `256color`:
 
         xterm-256color
         screen-256color
 
-   The exact value depends on your terminal emulator.
+   The "optimal" value depends on your terminal emulator, though.
 
 2. Optionally, configure your terminal multiplexer to use a proper `$TERM`.
 
