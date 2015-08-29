@@ -7,7 +7,7 @@
 
 ### Introduction
 
-When run in a terminal emulator, either via a multiplexer or not, Vim is always limited by the capabilities of the emulator itself. Most emulators in use today are just as able of displaying millions of colors as GVim/MacVim but various good and bad reasons usually limit them to the 256 more or less standardized colors in [the xterm palette](https://upload.wikimedia.org/wikipedia/en/1/15/Xterm_256color_chart.svg). Moreover, those emulators generally don't like to brag about their colors capabilities so they tend to present themselves to the programs they host as "color-challenged" by default.
+When run in a terminal emulator, either via a multiplexer or not, Vim is always limited by the capabilities of the emulator itself. Most emulators in use today are just as able of displaying millions of colors as GVim/MacVim but various good and bad reasons usually limit them to the 256 more or less standardized colors in [the xterm palette](https://upload.wikimedia.org/wikipedia/en/1/15/Xterm_256color_chart.svg). Moreover, those emulators generally don't like to brag about their color capabilities so they tend to present themselves to the programs they host as "color-challenged" by default.
 
 But one thing is certain: given the right information, Vim *always* does the right thing.
 
