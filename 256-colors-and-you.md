@@ -96,15 +96,19 @@ I couldn't find a reliable way to set the default `TERM` beside hardcoding it in
 
 ### Gnome
 
-This method works for Gnome terminal and Terminator.
+This method works for Gnome terminal, Terminator, and XFCE4 terminal.
 
 Add the following lines to `~/.bashrc` (or similar file):
 
-        if [ $TERM == "xterm" ] ; then
-            if [ $COLORTERM -a $COLORTERM = "gnome-terminal" ] ; then
+    if [ $TERM == "xterm" ] ; then
+        if [ -n $COLORTERM ] ; then
+            if [ $COLORTERM = "gnome-terminal" -o $COLORTERM = "xfce-terminal" ] ; then
                 TERM=xterm-256color
-            fi
+            if
+        elif [ -n "$VTE_VERSION" ] ; then
+            TERM=xterm-256color
         fi
+    fi
 
 ### KDE
 
