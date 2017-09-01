@@ -104,7 +104,7 @@ Add the following lines to `~/.bashrc` (or similar file):
         if [ -n $COLORTERM ] ; then
             if [ $COLORTERM = "gnome-terminal" -o $COLORTERM = "xfce-terminal" ] ; then
                 TERM=xterm-256color
-            if
+            fi
         elif [ -n "$VTE_VERSION" ] ; then
             TERM=xterm-256color
         fi
